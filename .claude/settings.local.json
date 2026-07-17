@@ -13,7 +13,8 @@
       "mcp__playwright__browser_click",
       "mcp__myDemoMcp__add",
       "Skill(update-config)",
-      "Bash(pwsh:*)"
+      "Bash(pwsh:*)",
+      "Bash(git push *)"
     ],
     "deny": [],
     "ask": []
